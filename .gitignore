@@ -1,0 +1,37 @@
+﻿
+# Android Studio
+.idea/
+*.iml
+.vscode/
+
+# Gradle and generated files
+.gradle/
+.kotlin/
+**/build/
+local.properties
+.externalNativeBuild/
+.cxx/
+bin/
+*.class
+
+# Logs, temporary files and OS metadata
+*.log
+*.tmp
+*.bak
+*.orig
+*.rej
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local secrets and signing files
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+keystore.properties
+
+# Local recovery snapshots
+/.recovery/
+*.zip

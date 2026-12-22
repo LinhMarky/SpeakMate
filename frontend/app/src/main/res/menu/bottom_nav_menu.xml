@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@drawable/ic_sm_nav_home"
+        android:title="Trang chủ" />
+
+    <item
+        android:id="@+id/nav_speaking"
+        android:icon="@drawable/ic_sm_nav_mic"
+        android:title="Luyện nói" />
+
+    <item
+        android:id="@+id/nav_flashcards"
+        android:icon="@drawable/ic_sm_nav_book"
+        android:title="Bộ thẻ" />
+
+    <item
+        android:id="@+id/nav_profile"
+        android:icon="@drawable/ic_sm_nav_profile"
+        android:title="Cá nhân" />
+
+</menu>
